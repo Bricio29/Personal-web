@@ -198,6 +198,10 @@ section {
 .header-content .right-header .name span {
   color: var(--color-secondary);
 }
+.header-content .right-header .subtitle {
+  font-size: 2rem;
+  padding-top: 1rem;
+}
 .header-content .right-header p {
   margin: 1.5rem 0;
   line-height: 2rem;
@@ -685,7 +689,7 @@ section {
   z-index: -1;
   transform: translate(-50%, -50%);
   font-weight: 800;
-  font-size: 6.3rem;
+  font-size: 1rem;
 }
 
 .about-container .left-about p {
